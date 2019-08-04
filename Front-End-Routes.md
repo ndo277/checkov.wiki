@@ -3,17 +3,17 @@
     * Splash
     * Login Form
     * Signup Form  
-* `/:username/all`
+* `/all`
     * Display all user's tasks
     * Display steps for selected task
     * Search Bar/Log Out
     * Nav Sidebar
-* `/:username/completed`
+* `/completed`
     * Display user's completed tasks
     * Display steps for selected task
     * Search Bar/Log Out
     * Nav Sidebar
-* `/:username/incomplete`
+* `/incomplete`
     * Display user's incomplete tasks
     * Display steps for selected task
     * Search Bar/Log Out
