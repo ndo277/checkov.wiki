@@ -2,7 +2,7 @@ Welcome to the Checkov wiki!
 
 ## Design Documents
 
-* MVP List
+* [MVP List](https://github.com/ndo277/checkov/wiki/MVP-List)
 * Database Schema
 * Sample State
 * Front End Routes
