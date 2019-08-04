@@ -3,7 +3,7 @@ Welcome to the Checkov wiki!
 ## Design Documents
 
 * [MVP List](https://github.com/ndo277/checkov/wiki/MVP-List)
-* Database Schema
+* [Database Schema](https://github.com/ndo277/checkov/wiki/Database-Schema)
 * Sample State
 * Front End Routes
 * Back End Routes
