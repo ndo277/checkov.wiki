@@ -9,14 +9,14 @@
 **3. Tasks (8/5/2019)**
   * Users can create tasks
   * Users can check off/uncheck completed/incomplete tasks
-  * Users can delete a single task or completed tasks
+  * Users can delete a single task or checked tasks
   * Users can edit tasks 
-  * Users can filter tasks (all/completed/incomplete)
+  * Users can filter tasks (all/checked/unchecked)
 
 **4. Steps (8/8/2019)**
   * Users can add steps to a task
   * Users can check off/uncheck completed/incomplete steps
-  * Users can delete a single task or completed steps
+  * Users can delete a single task or checked steps
   * Users can edit steps to a task
 
 **5. Search (8/12/2019)**
