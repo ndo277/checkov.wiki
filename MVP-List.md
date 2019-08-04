@@ -4,6 +4,7 @@
   * Users can sign up, sign in, and sign out
   * Users can use a demo sign in to try out the app
   * Users can't use certain features without logging in
+  * Users will see errors if entering the wrong credentials
 
 **3. Tasks (8/5/2019)**
   * Users can create tasks
