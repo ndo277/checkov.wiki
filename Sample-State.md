@@ -34,8 +34,8 @@
     }
   },
   errors: {
-    login: ["Incorrect username/password combination."],
-    task: ["Task cannot be blank."]
+    sessionErrors: ["Incorrect username/password combination."],
+    taskErrors: ["Task cannot be blank."]
   },
   session: {
     currentUserId: 1
