@@ -8,12 +8,12 @@
     * Display steps for selected task
     * Search Bar/Log Out
     * Nav Sidebar
-* `/completed`
+* `/checked`
     * Display user's completed tasks
     * Display steps for selected task
     * Search Bar/Log Out
     * Nav Sidebar
-* `/incomplete`
+* `/unchecked`
     * Display user's incomplete tasks
     * Display steps for selected task
     * Search Bar/Log Out
