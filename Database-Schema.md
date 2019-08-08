@@ -16,7 +16,7 @@
 | `id`          | integer    | not null, indexed, primary key |
 | `user_id`     | integer    | not null, indexed, foreign key |
 | `body`     | text       | not null                                |
-| `checked`  | boolean   | not null                       |
+| `checked`  | boolean   | default: false                       |
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
@@ -29,7 +29,7 @@
 | `id`          | integer    | not null, indexed, primary key |
 | `task_id`     | integer    | not null, indexed, foreign key |
 | `body`     | text       | not null                                |
-| `checked`  | boolean   | not null                       |
+| `checked`  | boolean   | default: false                       |
 | `created_at`  | datetime   | not null                       |
 | `updated_at`  | datetime   | not null                       |
 
