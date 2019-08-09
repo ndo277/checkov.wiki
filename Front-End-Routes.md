@@ -3,7 +3,7 @@
     * Splash
     * Login Form
     * Signup Form  
-* `/all`
+* `/users/:id/tasks`
     * Display all user's tasks
     * Display steps for selected task
     * Search Bar/Log Out
