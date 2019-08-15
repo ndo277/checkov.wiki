@@ -20,6 +20,6 @@
   * Users can edit steps to a task
 
 **5. Search (8/12/2019)**
-  * Users can search for certain tasks and steps simultaneously
+  * Users can search for certain tasks
 
 **6. Production README (8/15/2019)**
